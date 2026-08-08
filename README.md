@@ -1,11 +1,10 @@
 ## ✨ about me
 
 > hi! i'm Amanda, i'm 21 years old, and i currently study a bachelors in software engineering at AU.
+> atm i'm learning C# for app development & i started learning rust too!
 
 ## 🛠️ languages & tools
 > here are some of the languages and tools i've either already a good grasp on or that i'm currently learning!
-> i mainly make projects in C#, C++ and Python, tho i also really like app and web development.
-> generally i enjoy combining creativity, design and code!
 
 <p align="center">
   <a href="https://skillicons.dev">
