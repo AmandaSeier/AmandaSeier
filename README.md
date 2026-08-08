@@ -16,6 +16,6 @@
 ## 📊 statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmandaSeier&show_icons=true&theme=radical" alt="GitHub Stats" width="50%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmandaSeier&theme=radical" alt="GitHub Streak" width="50%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AmandaSeier&show_icons=true&theme=radical" width="50%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmandaSeier&theme=radical" width="50%" />
 </p>
