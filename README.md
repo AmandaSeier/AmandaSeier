@@ -12,10 +12,3 @@
     <img src="https://skillicons.dev/icons?i=c,cs,cpp,py,rust,js,html,css,figma,ae,ai,ps,vscode,pycharm" />
   </a>
 </p>
-
-## 📊 statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmandaSeier&show_icons=true&theme=radical" width="75%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmandaSeier&theme=radical" width="75%" />
-</p>
