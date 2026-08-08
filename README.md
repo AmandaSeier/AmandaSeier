@@ -9,6 +9,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,py,rust,js,html,css,avalonia,figma,ae,ai,ps,vscode,pycharm" />
+    <img src="https://skillicons.dev/icons?i=c,cs,cpp,py,rust,js,html,css,figma,ae,ai,ps,xd,vscode,pycharm" />
   </a>
 </p>
