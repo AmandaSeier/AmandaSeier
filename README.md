@@ -1,6 +1,6 @@
 ## ✨ about me
 
-> hi! i'm Amanda, i'm 21 years old, and i currently study a bachelors in software engineering at AU.
+> hi! i'm Amanda, i'm 22 years old, and i currently study a bachelors in software engineering at AU.
 > atm i'm learning C# for app development & i started learning rust too!
 
 ## 🛠️ languages & tools
